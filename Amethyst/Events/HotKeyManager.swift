@@ -399,41 +399,41 @@ class HotKeyManager<Application: ApplicationType>: NSObject {
     static func hotKeyNameToDefaultsKey() -> [[String]] {
         var hotKeyNameToDefaultsKey: [[String]] = []
 
-        hotKeyNameToDefaultsKey.append(["Cycle layout forward", CommandKey.cycleLayoutForward.rawValue])
-        hotKeyNameToDefaultsKey.append(["Cycle layout backwards", CommandKey.cycleLayoutBackward.rawValue])
-        hotKeyNameToDefaultsKey.append(["Shrink main pane", CommandKey.shrinkMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Expand main pane", CommandKey.expandMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Increase main pane count", CommandKey.increaseMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Decrease main pane count", CommandKey.decreaseMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Increase window max count", CommandKey.increaseWindowMaxCount.rawValue])
-        hotKeyNameToDefaultsKey.append(["Decrease window max count", CommandKey.decreaseWindowMaxCount.rawValue])
-        hotKeyNameToDefaultsKey.append(["Custom layout command 1", CommandKey.command1.rawValue])
-        hotKeyNameToDefaultsKey.append(["Custom layout command 2", CommandKey.command2.rawValue])
-        hotKeyNameToDefaultsKey.append(["Custom layout command 3", CommandKey.command3.rawValue])
-        hotKeyNameToDefaultsKey.append(["Custom layout command 4", CommandKey.command4.rawValue])
-        hotKeyNameToDefaultsKey.append(["Move focus counter clockwise", CommandKey.focusCCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Move focus clockwise", CommandKey.focusCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Move focus to main window", CommandKey.focusMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Move focus to counter clockwise screen", CommandKey.focusScreenCCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Move focus to clockwise screen", CommandKey.focusScreenCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Swap focused window to counter clockwise screen", CommandKey.swapScreenCCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Swap focused window to clockwise screen", CommandKey.swapScreenCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Swap focused window counter clockwise", CommandKey.swapCCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Swap focused window clockwise", CommandKey.swapCW.rawValue])
-        hotKeyNameToDefaultsKey.append(["Swap focused window with main window", CommandKey.swapMain.rawValue])
-        hotKeyNameToDefaultsKey.append(["Force windows to be reevaluated", CommandKey.reevaluateWindows.rawValue])
-        hotKeyNameToDefaultsKey.append(["Throw focused window to space left", CommandKey.throwSpaceLeft.rawValue])
-        hotKeyNameToDefaultsKey.append(["Throw focused window to space right", CommandKey.throwSpaceRight.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Cycle layout forward", comment: ""), CommandKey.cycleLayoutForward.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Cycle layout backwards", comment: ""), CommandKey.cycleLayoutBackward.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Shrink main pane", comment: ""), CommandKey.shrinkMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Expand main pane", comment: ""), CommandKey.expandMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Increase main pane count", comment: ""), CommandKey.increaseMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Decrease main pane count", comment: ""), CommandKey.decreaseMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Increase window max count", comment: ""), CommandKey.increaseWindowMaxCount.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Decrease window max count", comment: ""), CommandKey.decreaseWindowMaxCount.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Custom layout command 1", comment: ""), CommandKey.command1.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Custom layout command 2", comment: ""), CommandKey.command2.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Custom layout command 3", comment: ""), CommandKey.command3.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Custom layout command 4", comment: ""), CommandKey.command4.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Move focus counter clockwise", comment: ""), CommandKey.focusCCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Move focus clockwise", comment: ""), CommandKey.focusCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Move focus to main window", comment: ""), CommandKey.focusMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Move focus to counter clockwise screen", comment: ""), CommandKey.focusScreenCCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Move focus to clockwise screen", comment: ""), CommandKey.focusScreenCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Swap focused window to counter clockwise screen", comment: ""), CommandKey.swapScreenCCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Swap focused window to clockwise screen", comment: ""), CommandKey.swapScreenCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Swap focused window counter clockwise", comment: ""), CommandKey.swapCCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Swap focused window clockwise", comment: ""), CommandKey.swapCW.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Swap focused window with main window", comment: ""), CommandKey.swapMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Force windows to be reevaluated", comment: ""), CommandKey.reevaluateWindows.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Throw focused window to space left", comment: ""), CommandKey.throwSpaceLeft.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Throw focused window to space right", comment: ""), CommandKey.throwSpaceRight.rawValue])
 
         (1...16).forEach { spaceNumber in
-            let name = "Throw focused window to space \(spaceNumber)"
+            let name = String(format: NSLocalizedString("Throw focused window to space %d", comment: ""), spaceNumber)
 
             hotKeyNameToDefaultsKey.append([name, "\(CommandKey.throwSpacePrefix.rawValue)-\(spaceNumber)"])
         }
 
         (1...5).forEach { screenNumber in
-            let focusCommandName = "Focus screen \(screenNumber)"
-            let throwCommandName = "Throw focused window to screen \(screenNumber)"
+            let focusCommandName = String(format: NSLocalizedString("Focus screen %d", comment: ""), screenNumber)
+            let throwCommandName = String(format: NSLocalizedString("Throw focused window to screen %d", comment: ""), screenNumber)
             let focusCommandKey = "\(CommandKey.focusScreenPrefix.rawValue)-\(screenNumber)"
             let throwCommandKey = "\(CommandKey.throwScreenPrefix.rawValue)-\(screenNumber)"
 
@@ -441,22 +441,22 @@ class HotKeyManager<Application: ApplicationType>: NSObject {
             hotKeyNameToDefaultsKey.append([throwCommandName, throwCommandKey])
         }
 
-        hotKeyNameToDefaultsKey.append(["Toggle float for focused window", CommandKey.toggleFloat.rawValue])
-        hotKeyNameToDefaultsKey.append(["Display current layout", CommandKey.displayCurrentLayout.rawValue])
-        hotKeyNameToDefaultsKey.append(["Toggle focus follows mouse", CommandKey.toggleFocusFollowsMouse.rawValue])
-        hotKeyNameToDefaultsKey.append(["Toggle global tiling", CommandKey.toggleTiling.rawValue])
-        hotKeyNameToDefaultsKey.append(["Enable global tiling", CommandKey.enableTiling.rawValue])
-        hotKeyNameToDefaultsKey.append(["Disable global tiling", CommandKey.disableTiling.rawValue])
-        hotKeyNameToDefaultsKey.append(["Toggle new windows to main pane sending", CommandKey.toggleNewWindowsToMain.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Toggle float for focused window", comment: ""), CommandKey.toggleFloat.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Display current layout", comment: ""), CommandKey.displayCurrentLayout.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Toggle focus follows mouse", comment: ""), CommandKey.toggleFocusFollowsMouse.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Toggle global tiling", comment: ""), CommandKey.toggleTiling.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Enable global tiling", comment: ""), CommandKey.enableTiling.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Disable global tiling", comment: ""), CommandKey.disableTiling.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Toggle new windows to main pane sending", comment: ""), CommandKey.toggleNewWindowsToMain.rawValue])
 
         for (layoutKey, layoutName) in LayoutType<Application.Window>.availableLayoutStrings() {
-            let commandName = "Select \(layoutName) layout"
+            let commandName = String(format: NSLocalizedString("Select %@ layout", comment: ""), layoutName)
             let commandKey = "select-\(layoutKey)-layout"
             hotKeyNameToDefaultsKey.append([commandName, commandKey])
         }
 
-        hotKeyNameToDefaultsKey.append(["Reset layouts", CommandKey.resetLayouts.rawValue])
-        hotKeyNameToDefaultsKey.append(["Relaunch Amethyst", CommandKey.relaunchAmethyst.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Reset layouts", comment: ""), CommandKey.resetLayouts.rawValue])
+        hotKeyNameToDefaultsKey.append([NSLocalizedString("Relaunch Amethyst", comment: ""), CommandKey.relaunchAmethyst.rawValue])
 
         return hotKeyNameToDefaultsKey
     }

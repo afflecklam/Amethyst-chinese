@@ -1,0 +1,94 @@
+/* 菜单栏动态文案 */
+"Version %@ (%@)" = "版本 %@ (%@)";
+"Disable" = "禁用平铺";
+"Disable Tiling" = "禁用平铺";
+"Enable Tiling" = "启用平铺";
+"Unable to determine current screen" = "无法识别当前屏幕";
+"No layouts enabled" = "未启用任何布局";
+"Warning" = "警告";
+"You have a .amethyst file, which can override in-app preferences. You may encounter unexpected behavior." = "检测到 .amethyst 配置文件，该文件可能会覆盖应用内偏好设置，导致行为与界面设置不一致。";
+
+/* 配置加载错误弹窗 */
+"Error loading configuration" = "加载配置文件失败";
+"Error loading default configuration" = "加载默认配置失败";
+"Error loading mod1" = "加载主修饰键 (mod1) 失败";
+"Error loading mod2" = "加载副修饰键 (mod2) 失败";
+
+/* 浮动应用偏好设置 */
+"Select from applications..." = "从应用程序中选择...";
+"Manually enter identifier..." = "手动输入应用标识符...";
+"Select" = "选择";
+"Application Bundle ID" = "应用 Bundle ID";
+"Window Title" = "窗口标题";
+"Add" = "添加";
+"Cancel" = "取消";
+
+/* HUD 屏幕提示 */
+"None" = "无";
+"Tiling Enabled" = "平铺已启用";
+"Tiling Disabled" = "平铺已禁用";
+"On" = "开启";
+"Off" = "关闭";
+"Unlimited" = "无限制";
+"New Windows to Main Pane: %@" = "新窗口放入主窗格：%@";
+"Window Max Count: %@" = "最大窗口数量：%@";
+
+/* 布局名称（中文为主 + 英文括注） */
+"Tall" = "高栏 (Tall)";
+"Tall Right" = "右侧高栏 (Tall Right)";
+"Wide" = "宽栏 (Wide)";
+"Two Pane" = "双窗格 (Two Pane)";
+"Two Pane Right" = "右侧双窗格 (Two Pane Right)";
+"Fullscreen" = "全屏 (Fullscreen)";
+"Floating" = "浮动 (Floating)";
+"Column" = "纵向分栏 (Column)";
+"Row" = "横向分行 (Row)";
+"3Column Left" = "三栏左主 (3Column Left)";
+"3Column Middle" = "三栏中主 (3Column Middle)";
+"3Column Right" = "三栏右主 (3Column Right)";
+"4Column Left" = "四栏左主 (4Column Left)";
+"4Column Right" = "四栏右主 (4Column Right)";
+"Widescreen Tall" = "宽屏高栏 (Widescreen Tall)";
+"Widescreen Tall Right" = "宽屏右侧高栏 (Widescreen Tall Right)";
+"Binary Space Partitioning" = "二叉空间分割 (BSP)";
+"Custom" = "自定义 (Custom)";
+
+/* 快捷键名称 */
+"Cycle layout forward" = "顺序切换下一个布局";
+"Cycle layout backwards" = "逆序切换上一个布局";
+"Shrink main pane" = "缩小主窗格";
+"Expand main pane" = "扩大主窗格";
+"Increase main pane count" = "增加主窗格窗口数";
+"Decrease main pane count" = "减少主窗格窗口数";
+"Increase window max count" = "增加最大窗口数";
+"Decrease window max count" = "减少最大窗口数";
+"Custom layout command 1" = "自定义布局命令 1";
+"Custom layout command 2" = "自定义布局命令 2";
+"Custom layout command 3" = "自定义布局命令 3";
+"Custom layout command 4" = "自定义布局命令 4";
+"Move focus counter clockwise" = "焦点逆时针移动";
+"Move focus clockwise" = "焦点顺时针移动";
+"Move focus to main window" = "焦点移至主窗口";
+"Move focus to counter clockwise screen" = "焦点移至逆时针屏幕";
+"Move focus to clockwise screen" = "焦点移至顺时针屏幕";
+"Swap focused window to counter clockwise screen" = "将焦点窗口移至逆时针屏幕";
+"Swap focused window to clockwise screen" = "将焦点窗口移至顺时针屏幕";
+"Swap focused window counter clockwise" = "焦点窗口逆时针交换";
+"Swap focused window clockwise" = "焦点窗口顺时针交换";
+"Swap focused window with main window" = "焦点窗口与主窗口交换";
+"Force windows to be reevaluated" = "强制重新排列窗口";
+"Throw focused window to space left" = "将焦点窗口移至左侧桌面空间";
+"Throw focused window to space right" = "将焦点窗口移至右侧桌面空间";
+"Throw focused window to space %d" = "将焦点窗口移至桌面空间 %d";
+"Focus screen %d" = "聚焦屏幕 %d";
+"Throw focused window to screen %d" = "将焦点窗口移至屏幕 %d";
+"Toggle float for focused window" = "切换焦点窗口的浮动/平铺状态";
+"Display current layout" = "显示当前布局";
+"Toggle focus follows mouse" = "切换窗口焦点跟随鼠标";
+"Toggle global tiling" = "切换全局平铺开关";
+"Enable global tiling" = "启用全局平铺";
+"Disable global tiling" = "禁用全局平铺";
+"Toggle new windows to main pane sending" = "切换新窗口是否放入主窗格";
+"Select %@ layout" = "切换到 %@ 布局";
+"Reset layouts" = "重置布局";
+"Relaunch Amethyst" = "重新启动 Amethyst";

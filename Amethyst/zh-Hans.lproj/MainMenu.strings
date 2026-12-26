@@ -1,0 +1,65 @@
+/* Class = "NSMenuItem"; title = "Quit Amethyst"; ObjectID = "545"; */
+"545.title" = "退出 Amethyst";
+
+/* Class = "NSMenuItem"; title = "Start Amethyst on Login"; ObjectID = "549"; */
+"549.title" = "登录时启动 Amethyst";
+
+/* Class = "NSMenuItem"; title = "Check for Updates..."; ObjectID = "554"; */
+"554.title" = "检查更新...";
+
+/* Class = "NSMenuItem"; title = "Reset Layouts"; ObjectID = "8DH-wG-R1x"; */
+"8DH-wG-R1x.title" = "重置布局";
+
+/* Class = "NSToolbarItem"; label = "Layouts"; ObjectID = "FsX-hN-WZb"; */
+"FsX-hN-WZb.label" = "布局";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Layouts"; ObjectID = "FsX-hN-WZb"; */
+"FsX-hN-WZb.paletteLabel" = "布局";
+
+/* Class = "NSToolbarItem"; label = "Debug"; ObjectID = "KUo-2v-ywG"; */
+"KUo-2v-ywG.label" = "调试";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Debug"; ObjectID = "KUo-2v-ywG"; */
+"KUo-2v-ywG.paletteLabel" = "调试";
+
+/* Class = "NSToolbarItem"; label = "Floating"; ObjectID = "QEp-pN-Lz9"; */
+"QEp-pN-Lz9.label" = "浮动";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Floating"; ObjectID = "QEp-pN-Lz9"; */
+"QEp-pN-Lz9.paletteLabel" = "浮动";
+
+/* Class = "NSToolbarItem"; label = "General"; ObjectID = "WV2-G9-AL4"; */
+"WV2-G9-AL4.label" = "通用";
+
+/* Class = "NSToolbarItem"; paletteLabel = "General"; ObjectID = "WV2-G9-AL4"; */
+"WV2-G9-AL4.paletteLabel" = "通用";
+
+/* Class = "NSMenuItem"; title = "Version"; ObjectID = "bNZ-Ry-Q4Q"; */
+"bNZ-Ry-Q4Q.title" = "版本";
+
+/* Class = "NSMenuItem"; title = "Relaunch Amethyst"; ObjectID = "crd-PN-Vy2"; */
+"crd-PN-Vy2.title" = "重新启动 Amethyst";
+
+/* Class = "NSToolbarItem"; label = "Mouse"; ObjectID = "dfc-D6-FsG"; */
+"dfc-D6-FsG.label" = "鼠标";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Mouse"; ObjectID = "dfc-D6-FsG"; */
+"dfc-D6-FsG.paletteLabel" = "鼠标";
+
+/* Class = "NSToolbarItem"; label = "Shortcuts"; ObjectID = "j0a-87-Yvz"; */
+"j0a-87-Yvz.label" = "快捷键";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Shortcuts"; ObjectID = "j0a-87-Yvz"; */
+"j0a-87-Yvz.paletteLabel" = "快捷键";
+
+/* Class = "NSMenuItem"; title = "Layouts"; ObjectID = "layouts-menu-item"; */
+"layouts-menu-item.title" = "布局";
+
+/* Class = "NSMenuItem"; title = "Close"; ObjectID = "qQS-B4-nPy"; */
+"qQS-B4-nPy.title" = "关闭";
+
+/* Class = "NSMenuItem"; title = "Disable Tiling"; ObjectID = "rjJ-w4-5Ht"; */
+"rjJ-w4-5Ht.title" = "禁用平铺";
+
+/* Class = "NSMenuItem"; title = "Preferences..."; ObjectID = "utO-om-0eu"; */
+"utO-om-0eu.title" = "偏好设置...";

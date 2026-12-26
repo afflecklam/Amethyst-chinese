@@ -279,13 +279,13 @@ extension FourColumnLayout {
 
 // implement the two variants
 class FourColumnLeftLayout<Window: WindowType>: FourColumnLayout<Window>, PanedLayout {
-    override static var layoutName: String { return "4Column Left" }
+    override static var layoutName: String { return NSLocalizedString("4Column Left", comment: "") }
     override static var layoutKey: String { return "4column-left" }
     override static var mainColumn: FourColumn { return .middleLeft }
 }
 
 class FourColumnRightLayout<Window: WindowType>: FourColumnLayout<Window>, PanedLayout {
-    override static var layoutName: String { return "4Column Right" }
+    override static var layoutName: String { return NSLocalizedString("4Column Right", comment: "") }
     override static var layoutKey: String { return "4column-right" }
     override static var mainColumn: FourColumn { return .middleRight }
 }

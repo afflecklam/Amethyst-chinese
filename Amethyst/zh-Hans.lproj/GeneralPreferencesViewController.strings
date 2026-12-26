@@ -1,0 +1,113 @@
+/* Class = "NSTextFieldCell"; title = "Window Minimum Width:"; ObjectID = "0ju-6y-OxU"; */
+"0ju-6y-OxU.title" = "窗口最小宽度：";
+
+/* Class = "NSButtonCell"; title = "Follow thrown windows between spaces"; ObjectID = "1GI-LA-8ET"; */
+"1GI-LA-8ET.title" = "跨桌面空间移动窗口时自动跟随";
+
+/* Class = "NSTextFieldCell"; title = "When enabled, margins will not be applied on fullscreen layout or when there is only one window"; ObjectID = "4nQ-Bx-cFB"; */
+"4nQ-Bx-cFB.title" = "启用后，全屏布局或仅有单个窗口时不应用窗口边距";
+
+/* Class = "NSButtonCell"; title = "Enabled"; ObjectID = "59W-1k-G1j"; */
+"59W-1k-G1j.title" = "启用";
+
+/* Class = "NSButtonCell"; title = "Disable screen padding on built-in display"; ObjectID = "9Vr-QQ-tmB"; */
+"9Vr-QQ-tmB.title" = "在内建显示器上禁用屏幕内边距";
+
+/* Class = "NSButtonCell"; title = "Start with tiling disabled"; ObjectID = "A9W-Ze-p4M"; */
+"A9W-Ze-p4M.title" = "启动时默认禁用平铺";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "Cim-aU-dOb"; */
+"Cim-aU-dOb.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "Screen Padding:"; ObjectID = "HDC-ka-f0i"; */
+"HDC-ka-f0i.title" = "屏幕内边距：";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "HYL-Bb-2dr"; */
+"HYL-Bb-2dr.title" = "px";
+
+/* Class = "NSTextFieldCell"; placeholderString = "0"; ObjectID = "KNK-Rf-z97"; */
+"KNK-Rf-z97.placeholderString" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "KNK-Rf-z97"; */
+"KNK-Rf-z97.title" = "0";
+
+/* Class = "NSButtonCell"; title = "Ignore menu bars"; ObjectID = "LKn-n5-1ay"; */
+"LKn-n5-1ay.title" = "忽略菜单栏";
+
+/* Class = "NSTextFieldCell"; title = "Window Margins:"; ObjectID = "LnD-6G-RSL"; */
+"LnD-6G-RSL.title" = "窗口边距：";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "Lpd-Mr-7br"; */
+"Lpd-Mr-7br.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "POe-gx-hyp"; */
+"POe-gx-hyp.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "Qfs-D0-k4Z"; */
+"Qfs-D0-k4Z.title" = "px";
+
+/* Class = "NSButtonCell"; title = "Hide menu bar icon"; ObjectID = "Tdh-J4-2ut"; */
+"Tdh-J4-2ut.title" = "隐藏菜单栏图标";
+
+/* Class = "NSButtonCell"; title = "Display layout when changing layouts"; ObjectID = "UVr-KG-wFB"; */
+"UVr-KG-wFB.title" = "切换布局时显示提示";
+
+/* Class = "NSTextFieldCell"; placeholderString = "0"; ObjectID = "V9T-4b-d2u"; */
+"V9T-4b-d2u.placeholderString" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "V9T-4b-d2u"; */
+"V9T-4b-d2u.title" = "0";
+
+/* Class = "NSTextFieldCell"; placeholderString = "0"; ObjectID = "WdP-se-3sK"; */
+"WdP-se-3sK.placeholderString" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "WdP-se-3sK"; */
+"WdP-se-3sK.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "YGR-J5-VCh"; */
+"YGR-J5-VCh.title" = "0";
+
+/* Class = "NSButtonCell"; title = "Smart Window Margins"; ObjectID = "ZRJ-ZP-g2F"; */
+"ZRJ-ZP-g2F.title" = "智能窗口边距";
+
+/* Class = "NSTextFieldCell"; title = "Heads Up Display:"; ObjectID = "dFS-Je-lML"; */
+"dFS-Je-lML.title" = "屏幕提示（HUD）：";
+
+/* Class = "NSTextFieldCell"; placeholderString = "0"; ObjectID = "dIm-1r-QMy"; */
+"dIm-1r-QMy.placeholderString" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "dIm-1r-QMy"; */
+"dIm-1r-QMy.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "h2u-LR-IWG"; */
+"h2u-LR-IWG.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "hSf-ej-InP"; */
+"hSf-ej-InP.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "Window Minimum Height:"; ObjectID = "mfB-fg-Gyl"; */
+"mfB-fg-Gyl.title" = "窗口最小高度：";
+
+/* Class = "NSButtonCell"; title = "Notify when toggling new windows to main pane"; ObjectID = "new-win-hud-cell"; */
+"new-win-hud-cell.title" = "切换新窗口进入主窗格时显示提示";
+
+/* Class = "NSButtonCell"; title = "Display layout when changing spaces"; ObjectID = "o6e-e0-t64"; */
+"o6e-e0-t64.title" = "切换桌面空间时显示布局提示";
+
+/* Class = "NSTextFieldCell"; title = "General:"; ObjectID = "oHM-Bk-m8H"; */
+"oHM-Bk-m8H.title" = "通用：";
+
+/* Class = "NSButtonCell"; title = "Send new windows to main pane"; ObjectID = "stG-cM-1bg"; */
+"stG-cM-1bg.title" = "新窗口默认放入主窗格";
+
+/* Class = "NSTextFieldCell"; title = "Maximum Window Count:"; ObjectID = "tjT-rh-6Es"; */
+"tjT-rh-6Es.title" = "最大窗口数量：";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "vw6-0c-vUA"; */
+"vw6-0c-vUA.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "w0U-n3-qzM"; */
+"w0U-n3-qzM.title" = "0";
+
+/* Class = "NSButtonCell"; title = "Notify when changing maximum window count"; ObjectID = "wnd-cnt-hud-cell"; */
+"wnd-cnt-hud-cell.title" = "修改最大窗口数量时显示提示";

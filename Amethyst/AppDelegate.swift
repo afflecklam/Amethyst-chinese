@@ -94,8 +94,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let hideMenuBarIcon: Bool = UserConfiguration.shared.hideMenuBarIcon()
         statusItem?.isVisible = !hideMenuBarIcon
 
-        versionMenuItem?.title = "Version \(shortVersion) (\(version))"
-        toggleGlobalTilingMenuItem?.title = "Disable"
+        versionMenuItem?.title = String(format: NSLocalizedString("Version %@ (%@)", comment: ""), shortVersion, version)
+        toggleGlobalTilingMenuItem?.title = NSLocalizedString("Disable", comment: "")
 
         startAtLoginMenuItem?.state = (LoginServiceKit.isExistLoginItems(at: Bundle.main.bundlePath) ? .on : .off)
 
@@ -168,8 +168,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         if shouldWarn && UserConfiguration.shared.hasCustomConfiguration() {
             let alert = NSAlert()
             alert.alertStyle = .warning
-            alert.messageText = "Warning"
-            alert.informativeText = "You have a .amethyst file, which can override in-app preferences. You may encounter unexpected behavior."
+            alert.messageText = NSLocalizedString("Warning", comment: "")
+            alert.informativeText = NSLocalizedString("You have a .amethyst file, which can override in-app preferences. You may encounter unexpected behavior.", comment: "")
             alert.showsSuppressionButton = true
             alert.runModal()
 
@@ -203,7 +203,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }()
 
         guard let screenManager = screenManager else {
-            let errorItem = NSMenuItem(title: "Unable to determine current screen", action: nil, keyEquivalent: "")
+            let errorItem = NSMenuItem(title: NSLocalizedString("Unable to determine current screen", comment: ""), action: nil, keyEquivalent: "")
             errorItem.isEnabled = false
             submenu.addItem(errorItem)
             return
@@ -214,7 +214,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
         // Check if no layouts are available and return early
         if layouts.isEmpty {
-            let noLayoutsItem = NSMenuItem(title: "No layouts enabled", action: nil, keyEquivalent: "")
+            let noLayoutsItem = NSMenuItem(title: NSLocalizedString("No layouts enabled", comment: ""), action: nil, keyEquivalent: "")
             noLayoutsItem.isEnabled = false
             submenu.addItem(noLayoutsItem)
             return
@@ -263,10 +263,10 @@ extension AppDelegate: UserConfigurationDelegate {
         var statusItemImage: NSImage?
         if UserConfiguration.shared.tilingEnabled == true {
             statusItemImage = NSImage(named: "icon-statusitem")
-            toggleGlobalTilingMenuItem?.title = "Disable Tiling"
+            toggleGlobalTilingMenuItem?.title = NSLocalizedString("Disable Tiling", comment: "")
         } else {
             statusItemImage = NSImage(named: "icon-statusitem-disabled")
-            toggleGlobalTilingMenuItem?.title = "Enable Tiling"
+            toggleGlobalTilingMenuItem?.title = NSLocalizedString("Enable Tiling", comment: "")
         }
         statusItemImage?.isTemplate = true
         statusItem?.image = statusItemImage

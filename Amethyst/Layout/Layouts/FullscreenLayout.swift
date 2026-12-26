@@ -9,7 +9,7 @@
 import Silica
 
 class FullscreenLayout<Window: WindowType>: Layout<Window> {
-    override static var layoutName: String { return "Fullscreen" }
+    override static var layoutName: String { return NSLocalizedString("Fullscreen", comment: "") }
     override static var layoutKey: String { return "fullscreen" }
 
     override var layoutDescription: String { return "" }

@@ -1,0 +1,47 @@
+/* Class = "NSTextFieldCell"; title = "Floating for the selected application will be restricted to the windows with titles matching the list above."; ObjectID = "0n3-tw-VMA"; */
+"0n3-tw-VMA.title" = "所选应用仅对标题匹配上方列表的窗口启用浮动。";
+
+/* Class = "NSBox"; title = "Box"; ObjectID = "8B5-OE-QRo"; */
+"8B5-OE-QRo.title" = "Box";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "FXn-uF-EOx"; */
+"FXn-uF-EOx.title" = "Text Cell";
+
+/* Class = "NSTextFieldCell"; title = "This option is recommended to avoid tiling dialogs for some applications."; ObjectID = "GHB-Qd-gAx"; */
+"GHB-Qd-gAx.title" = "建议开启此选项，避免部分应用的弹窗对话框被平铺。";
+
+/* Class = "NSTextFieldCell"; title = "No Application Selected"; ObjectID = "JQ7-XU-Edg"; */
+"JQ7-XU-Edg.title" = "未选择应用";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "Jgu-cx-aQv"; */
+"Jgu-cx-aQv.title" = "Text Cell";
+
+/* Class = "NSBox"; title = "Box"; ObjectID = "KqU-3F-KwY"; */
+"KqU-3F-KwY.title" = "Box";
+
+/* Class = "NSTextFieldCell"; title = "General:"; ObjectID = "OZb-cJ-WUP"; */
+"OZb-cJ-WUP.title" = "通用：";
+
+/* Class = "NSMenuItem"; title = "Automatically float applications listed"; ObjectID = "dBv-SS-kCX"; */
+"dBv-SS-kCX.title" = "自动浮动列表中的应用";
+
+/* Class = "NSBox"; title = "Window Title Restrictions"; ObjectID = "iHL-Zc-7k5"; */
+"iHL-Zc-7k5.title" = "窗口标题限制";
+
+/* Class = "NSButtonCell"; title = "Float small windows"; ObjectID = "phj-M8-HfQ"; */
+"phj-M8-HfQ.title" = "自动浮动小窗口";
+
+/* Class = "NSTextFieldCell"; title = "All Windows"; ObjectID = "q1g-cs-yOQ"; */
+"q1g-cs-yOQ.title" = "所有窗口";
+
+/* Class = "NSTextFieldCell"; title = "smaller than"; ObjectID = "sWs-Th-002"; */
+"sWs-Th-002.title" = "小于";
+
+/* Class = "NSTextFieldCell"; title = "px"; ObjectID = "sWs-Th-014"; */
+"sWs-Th-014.title" = "px";
+
+/* Class = "NSTextFieldCell"; title = "Floating an application means that windows from that application will automatically be treated as floating. Windows can still manually be tiled or floated by toggling their floating state."; ObjectID = "ynm-bG-Bg4"; */
+"ynm-bG-Bg4.title" = "将应用设为浮动后，该应用的窗口将默认以浮动方式显示，你仍可随时手动切换平铺或浮动状态。";
+
+/* Class = "NSMenuItem"; title = "Automatically float all applications except those listed"; ObjectID = "zy1-GY-HeS"; */
+"zy1-GY-HeS.title" = "除列表中的应用外全部自动浮动";

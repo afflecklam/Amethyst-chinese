@@ -115,12 +115,12 @@ extension WidescreenTallLayout: PanedLayout {
 
 class WidescreenTallLayoutLeft<Window: WindowType>: WidescreenTallLayout<Window> {
     override class var isRight: Bool { return false }
-    override static var layoutName: String { return "Widescreen Tall" }
+    override static var layoutName: String { return NSLocalizedString("Widescreen Tall", comment: "") }
     override static var layoutKey: String { return "widescreen-tall" }
 }
 
 class WidescreenTallLayoutRight<Window: WindowType>: WidescreenTallLayout<Window> {
     override class var isRight: Bool { return true }
-    override static var layoutName: String { return "Widescreen Tall Right" }
+    override static var layoutName: String { return NSLocalizedString("Widescreen Tall Right", comment: "") }
     override static var layoutKey: String { return "widescreen-tall-right" }
 }

@@ -9,7 +9,7 @@
 import Silica
 
 class TallLayout<Window: WindowType>: Layout<Window>, PanedLayout {
-    override static var layoutName: String { return "Tall" }
+    override static var layoutName: String { return NSLocalizedString("Tall", comment: "") }
     override static var layoutKey: String { return "tall" }
 
     enum CodingKeys: String, CodingKey {

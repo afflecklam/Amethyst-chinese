@@ -1,0 +1,29 @@
+/* Class = "NSTextFieldCell"; title = "Window Resize Interval:"; ObjectID = "2yM-aM-aV7"; */
+"2yM-aM-aV7.title" = "窗口调整步长：";
+
+/* Class = "NSTextFieldCell"; title = "You must relaunch for changes to take effect"; ObjectID = "AwT-2l-YBR"; */
+"AwT-2l-YBR.title" = "修改后需要重新启动才能生效";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "GHa-qO-WJ2"; */
+"GHa-qO-WJ2.title" = "Text Cell";
+
+/* Class = "NSButtonCell"; title = "Relaunch Amethyst"; ObjectID = "L4e-Ct-jBn"; */
+"L4e-Ct-jBn.title" = "重新启动 Amethyst";
+
+/* Class = "NSButtonCell"; title = "Restore layouts on launch"; ObjectID = "Olr-n2-FUF"; */
+"Olr-n2-FUF.title" = "启动时恢复上次布局";
+
+/* Class = "NSTextFieldCell"; title = "%"; ObjectID = "Ryz-ML-0Fd"; */
+"Ryz-ML-0Fd.title" = "%";
+
+/* Class = "NSTextFieldCell"; placeholderString = "5"; ObjectID = "ens-ER-ZXO"; */
+"ens-ER-ZXO.placeholderString" = "5";
+
+/* Class = "NSTextFieldCell"; title = "5"; ObjectID = "ens-ER-ZXO"; */
+"ens-ER-ZXO.title" = "5";
+
+/* Class = "NSButtonCell"; title = "Open Custom Layouts Folder"; ObjectID = "mK8-Rt-3Ln"; */
+"mK8-Rt-3Ln.title" = "打开自定义布局文件夹";
+
+/* Class = "NSTextFieldCell"; title = "General:"; ObjectID = "oS2-EX-GQs"; */
+"oS2-EX-GQs.title" = "通用：";

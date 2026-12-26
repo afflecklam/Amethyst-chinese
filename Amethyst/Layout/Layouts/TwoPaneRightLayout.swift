@@ -9,7 +9,7 @@
 import Silica
 
 class TwoPaneRightLayout<Window: WindowType>: Layout<Window>, PanedLayout {
-    override static var layoutName: String { return "Two Pane Right" }
+    override static var layoutName: String { return NSLocalizedString("Two Pane Right", comment: "") }
     override static var layoutKey: String { return "two-pane-right" }
 
     enum CodingKeys: String, CodingKey {

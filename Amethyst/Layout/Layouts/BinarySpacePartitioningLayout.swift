@@ -168,7 +168,7 @@ class BinarySpacePartitioningLayout<Window: WindowType>: StatefulLayout<Window> 
         case rootNode
     }
 
-    override static var layoutName: String { return "Binary Space Partitioning" }
+    override static var layoutName: String { return NSLocalizedString("Binary Space Partitioning", comment: "") }
     override static var layoutKey: String { return "bsp" }
 
     override var layoutDescription: String { return "\(lastKnownFocusedWindowID.debugDescription)" }

@@ -9,7 +9,7 @@
 import Silica
 
 class FloatingLayout<Window: WindowType>: Layout<Window> {
-    override static var layoutName: String { return "Floating" }
+    override static var layoutName: String { return NSLocalizedString("Floating", comment: "") }
     override static var layoutKey: String { return "floating" }
 
     override var layoutDescription: String { return "" }
