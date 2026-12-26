@@ -413,10 +413,10 @@ final class ScreenManager<Delegate: ScreenManagerDelegate>: NSObject, Codable {
     /// The title and description the layout HUD shows: the layout name, and under it either "Tiling Disabled" while
     /// tiling is off, or the layout's own description when the About layouts debug option asks for it.
     func layoutHUDContent() -> (title: String, description: String) {
-        let currentLayoutName = currentLayout.flatMap({ $0.layoutName }) ?? "None"
+        let currentLayoutName = currentLayout.flatMap({ $0.layoutName }) ?? NSLocalizedString("None", comment: "")
 
         guard userConfiguration.tilingEnabled else {
-            return (currentLayoutName, "Tiling Disabled")
+            return (currentLayoutName, NSLocalizedString("Tiling Disabled", comment: ""))
         }
 
         guard userConfiguration.showsLayoutDebugInfo() else {
@@ -442,7 +442,7 @@ final class ScreenManager<Delegate: ScreenManagerDelegate>: NSObject, Codable {
             return
         }
 
-        let title = userConfiguration.tilingEnabled ? "Tiling Enabled" : "Tiling Disabled"
+        let title = userConfiguration.tilingEnabled ? NSLocalizedString("Tiling Enabled", comment: "") : NSLocalizedString("Tiling Disabled", comment: "")
         DispatchQueue.main.async {
             self.displayCustomHUD(title: title)
         }

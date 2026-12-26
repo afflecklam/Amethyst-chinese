@@ -255,20 +255,20 @@ extension ThreeColumnLayout {
 // implement the three variants
 
 class ThreeColumnLeftLayout<Window: WindowType>: ThreeColumnLayout<Window>, PanedLayout {
-    override static var layoutName: String { return "3Column Left" }
+    override static var layoutName: String { return NSLocalizedString("3Column Left", comment: "") }
     override static var layoutKey: String { return "3column-left" }
     override static var mainColumn: Column { return .left }
 }
 
 class ThreeColumnMiddleLayout<Window: WindowType>: ThreeColumnLayout<Window>, PanedLayout {
-    override static var layoutName: String { return "3Column Middle" }
+    override static var layoutName: String { return NSLocalizedString("3Column Middle", comment: "") }
     // for backwards compatibility with users who still have 'middle-wide' in their active layouts
     override static var layoutKey: String { return "middle-wide" }
     override static var mainColumn: Column { return .middle }
 }
 
 class ThreeColumnRightLayout<Window: WindowType>: ThreeColumnLayout<Window>, PanedLayout {
-    override static var layoutName: String { return "3Column Right" }
+    override static var layoutName: String { return NSLocalizedString("3Column Right", comment: "") }
     override static var layoutKey: String { return "3column-right" }
     override static var mainColumn: Column { return .right }
 }

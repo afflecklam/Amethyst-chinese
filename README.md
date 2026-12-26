@@ -1,5 +1,7 @@
 # Amethyst
 
+> **[简体中文说明 / 中文版下载 (README.zh-CN.md)](README.zh-CN.md)** · **[Releases](https://github.com/afflecklam/Amethyst-chinese/releases)**
+
 [![Discussions](https://img.shields.io/github/discussions/ianyh/Amethyst)](https://github.com/ianyh/Amethyst/discussions)
 [![Open Source Helpers](https://www.codetriage.com/ianyh/amethyst/badges/users.svg)](https://www.codetriage.com/ianyh/amethyst)
 [![Reviewed by Hound](https://img.shields.io/badge/Reviewed_by-Hound-8E64B0.svg)](https://houndci.com)

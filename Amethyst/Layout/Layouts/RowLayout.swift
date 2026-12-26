@@ -9,7 +9,7 @@
 import Silica
 
 class RowLayout<Window: WindowType>: Layout<Window>, PanedLayout {
-    override static var layoutName: String { return "Row" }
+    override static var layoutName: String { return NSLocalizedString("Row", comment: "") }
     override static var layoutKey: String { return "row" }
 
     enum CodingKeys: String, CodingKey {

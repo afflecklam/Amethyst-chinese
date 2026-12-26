@@ -1,0 +1,14 @@
+/* Class = "NSButtonCell"; title = "About layouts"; ObjectID = "IhC-06-Coe"; */
+"IhC-06-Coe.title" = "显示布局调试信息";
+
+/* Class = "NSTextFieldCell"; title = "You must relaunch for changes to take effect"; ObjectID = "KfR-Yz-Cyo"; */
+"KfR-Yz-Cyo.title" = "修改后需要重新启动才能生效";
+
+/* Class = "NSButtonCell"; title = "Get development builds"; ObjectID = "NTI-ED-2OH"; */
+"NTI-ED-2OH.title" = "接收开发版更新";
+
+/* Class = "NSTextFieldCell"; title = "Updates:"; ObjectID = "aY2-1D-UHQ"; */
+"aY2-1D-UHQ.title" = "更新：";
+
+/* Class = "NSTextFieldCell"; title = "Show debug info:"; ObjectID = "ruf-97-sRi"; */
+"ruf-97-sRi.title" = "显示调试信息：";

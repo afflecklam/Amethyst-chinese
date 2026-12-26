@@ -362,7 +362,7 @@ class UserConfiguration: NSObject {
 
                 let alert = NSAlert()
                 alert.alertStyle = .critical
-                alert.messageText = "Error loading configuration"
+                alert.messageText = NSLocalizedString("Error loading configuration", comment: "")
                 alert.runModal()
             }
         } else if FileManager.default.fileExists(atPath: amethystXDGConfigPath, isDirectory: &isDirectory) {
@@ -373,7 +373,7 @@ class UserConfiguration: NSObject {
 
                 let alert = NSAlert()
                 alert.alertStyle = .critical
-                alert.messageText = "Error loading configuration"
+                alert.messageText = NSLocalizedString("Error loading configuration", comment: "")
                 alert.runModal()
             }
         } else if FileManager.default.fileExists(atPath: amethystJSONConfigPath, isDirectory: &isDirectory) {
@@ -384,7 +384,7 @@ class UserConfiguration: NSObject {
 
                 let alert = NSAlert()
                 alert.alertStyle = .critical
-                alert.messageText = "Error loading configuration"
+                alert.messageText = NSLocalizedString("Error loading configuration", comment: "")
                 alert.runModal()
             }
         }
@@ -395,7 +395,7 @@ class UserConfiguration: NSObject {
 
             let alert = NSAlert()
             alert.alertStyle = .critical
-            alert.messageText = "Error loading default configuration"
+            alert.messageText = NSLocalizedString("Error loading default configuration", comment: "")
             alert.runModal()
         }
 
@@ -412,7 +412,7 @@ class UserConfiguration: NSObject {
 
             let alert = NSAlert()
             alert.alertStyle = .critical
-            alert.messageText = "Error loading mod1"
+            alert.messageText = NSLocalizedString("Error loading mod1", comment: "")
             alert.runModal()
         }
 
@@ -421,7 +421,7 @@ class UserConfiguration: NSObject {
 
             let alert = NSAlert()
             alert.alertStyle = .critical
-            alert.messageText = "Error loading mod2"
+            alert.messageText = NSLocalizedString("Error loading mod2", comment: "")
             alert.runModal()
         }
 

@@ -1,0 +1,14 @@
+/* Class = "NSButtonCell"; title = "Resize windows using mouse"; ObjectID = "HHA-Vh-kIb"; */
+"HHA-Vh-kIb.title" = "使用鼠标调整窗口大小";
+
+/* Class = "NSButtonCell"; title = "Mouse follows focused windows"; ObjectID = "TxK-dN-e0P"; */
+"TxK-dN-e0P.title" = "鼠标跟随当前焦点窗口";
+
+/* Class = "NSTextFieldCell"; title = "Mouse:"; ObjectID = "XCu-B3-rM2"; */
+"XCu-B3-rM2.title" = "鼠标：";
+
+/* Class = "NSButtonCell"; title = "Focus follows mouse"; ObjectID = "qfr-yK-eHB"; */
+"qfr-yK-eHB.title" = "窗口焦点跟随鼠标";
+
+/* Class = "NSButtonCell"; title = "Swap windows using mouse"; ObjectID = "uXT-sp-FfQ"; */
+"uXT-sp-FfQ.title" = "使用鼠标交换窗口位置";
